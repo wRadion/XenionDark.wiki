@@ -1,5 +1,5 @@
 ### Preview
-![RadioButton](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/radiobutton.gif)
+![RadioButton](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/radiobutton.gif)
 
 ### Namespace
 `XenionDark.Controls`
