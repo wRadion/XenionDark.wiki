@@ -1,5 +1,5 @@
 ### Preview
-![Switch](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/switch.gif)
+![Switch](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/switch.gif)
 
 ### Namespace
 `XenionDark.Controls`
