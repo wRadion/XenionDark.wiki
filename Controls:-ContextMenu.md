@@ -1,5 +1,5 @@
 ### Preview
-![ContextMenu](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/contextmenu.gif)
+![ContextMenu](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/contextmenu.gif)
 
 # Important notes
 ## Add a separator
