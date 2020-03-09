@@ -1,5 +1,5 @@
 ### Preview
-![TextBox](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/textbox.gif)
+![TextBox](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/textbox.gif)
 
 ### Namespace
 `XenionDark.Controls`
