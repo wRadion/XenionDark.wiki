@@ -97,5 +97,3 @@ Don't forget the namespace declarations!
 If you run your application, you should see this:
 
 ![MainWindow](https://github.com/wRadion/XenionDark/blob/master/Wiki/XenionDark_MainWindow.png)
-
-Next step: Controls
