@@ -5,7 +5,7 @@
 1. Download the latest release [here](https://github.com/wRadion/XenionDark/releases).
 2. Add the reference to the dll in your projet:
 
-![Import DLL](https://github.com/wRadion/XenionDark/blob/master/README/XenionDark_HowToUse_ImportDll.gif)
+![Import DLL](https://github.com/wRadion/XenionDark/blob/master/Wiki/XenionDark_HowToUse_ImportDll.gif)
 
 3. Add the namespace declarations in your .xaml file(s):
 
@@ -96,6 +96,6 @@ Don't forget the namespace declarations!
 
 If you run your application, you should see this:
 
-![MainWindow](https://github.com/wRadion/XenionDark/blob/master/README/XenionDark_MainWindow.png)
+![MainWindow](https://github.com/wRadion/XenionDark/blob/master/Wiki/XenionDark_MainWindow.png)
 
 Next step: Controls
