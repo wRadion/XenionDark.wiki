@@ -1,5 +1,5 @@
 ### Preview
-![TextBlock](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/textblock.png)
+![TextBlock](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/textblock.png)
 
 ### Namespace
 `XenionDark.Controls`
