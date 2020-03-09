@@ -1,5 +1,5 @@
 ### Preview
-![Menu](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/menu.gif)
+![Menu](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/menu.gif)
 
 # Important notes
 ## Add a separator
