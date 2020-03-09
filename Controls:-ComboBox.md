@@ -1,5 +1,5 @@
 ### Preview
-![ComboBox](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/combobox.gif)
+![ComboBox](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/combobox.gif)
 
 # Important notes
 
