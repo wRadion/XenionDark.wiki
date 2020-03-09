@@ -4,15 +4,3 @@ Namespace declaration:
 ```xml
     xmlns:xd="clr-namespace:XenionDark.Controls;assembly=XenionDark"
 ```
-
-- Button
-- CheckBox
-- ComboBox
-- ContextMenu
-- ListBox
-- Menu
-- RadioButton
-- ScrollViewer
-- Switch (ToggleButton)
-- TextBlock
-- TextBox
