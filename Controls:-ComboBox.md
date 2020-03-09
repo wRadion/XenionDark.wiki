@@ -66,4 +66,8 @@ If you want to use static `ComboBoxItem` items use the default one (there's no ~
 [`System.Windows.Controls.ComboBox`](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.combobox)
 
 ### Custom Properties
-_None_
+
+#### `SizeToItems`
+> Enumeration, either `Manual`(_default_) or `Width`:
+  > - When set to `Manual`, the ComboBox width has to be manually set.
+  > - When set to `Width`, the ComboBox width will be automatically set to the largest item in the drop down.
