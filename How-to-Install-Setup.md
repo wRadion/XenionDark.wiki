@@ -1,5 +1,3 @@
-# How to Install/Setup
-
 1. [Download and Install XenionDark](#download-and-install-xeniondark)
 2. [Setup your first Window](#setup-your-first-window)
 
