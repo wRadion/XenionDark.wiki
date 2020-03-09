@@ -31,6 +31,24 @@ Example:
 </Window>
 ```
 
+4. And, add the `Generic.xaml` resource file in your `App.xaml`:
+
+```xml
+<Application x:Class="MyWPFApplication.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:MyWPFApplication"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/XenionDark;component/Themes/Generic.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
+```
+
 ## Setup your first Window
 
 To have the custom XenionDark window, your window has to inherit the `XenionDark.Windows.Window` class
@@ -74,24 +92,6 @@ Don't forget the namespace declarations!
 ```xml
   xmlns:xdw="clr-namespace:XenionDark.Windows;assembly=XenionDark"
   xmlns:xd="clr-namespace:XenionDark.Controls;assembly=XenionDark"
-```
-
-And, add the `Generic.xaml` resource file in your `App.xaml`:
-
-```xml
-<Application x:Class="MyWPFApplication.App"
-             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:MyWPFApplication"
-             StartupUri="MainWindow.xaml">
-    <Application.Resources>
-        <ResourceDictionary>
-            <ResourceDictionary.MergedDictionaries>
-                <ResourceDictionary Source="/XenionDark;component/Themes/Generic.xaml" />
-            </ResourceDictionary.MergedDictionaries>
-        </ResourceDictionary>
-    </Application.Resources>
-</Application>
 ```
 
 If you run your application, you should see this:
