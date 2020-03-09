@@ -12,6 +12,3 @@
 
 ### Custom Properties
 _None_
-
-### Properties
-The same as the default `System.Windows.Controls.Button`.
