@@ -16,14 +16,14 @@ The following code gives the preview above:
                 <xd:MenuItem Header="Folder" InputGestureText="Ctrl+Shift+O" />
             </xd:MenuItem>
             <xd:MenuItem Header="_Open" InputGestureText="Ctrl+O" />
-            <xd:MenuItem />
+            <xd:MenuItem /> <!-- This is a separator -->
             <xd:MenuItem Header="_Quit" InputGestureText="Alt+F4" />
         </xd:MenuItem>
         <xd:MenuItem Header="_Edit">
             <xd:MenuItem Header="Find" InputGestureText="Ctrl+F" />
             <xd:MenuItem Header="Check Me!" IsCheckable="True" />
         </xd:MenuItem>
-        <xd:MenuItem /> <!-- This is a separator -->
+        <xd:MenuItem /> <!-- This is another separator -->
         <xd:MenuItem Header="_About" />
     </xd:Menu>
 </DockPanel>
