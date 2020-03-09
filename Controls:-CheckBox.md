@@ -1,5 +1,5 @@
 ### Preview
-![CheckBox](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/checkbox.gif)
+![CheckBox](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/checkbox.gif)
 
 ### Namespace
 `XenionDark.Controls`
