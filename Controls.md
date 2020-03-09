@@ -1,4 +1,4 @@
-Here is the list of the controls available in the namespace `XenionDark.Controls`.
+All the controls are available in the namespace `XenionDark.Controls`.
 
 Namespace declaration:
 ```xml
