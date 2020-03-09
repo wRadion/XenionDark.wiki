@@ -1,5 +1,5 @@
 ### Preview
-![Button](https://github.com/wRadion/XenionDark/tree/master/Wiki/Controls/button.gif)
+![Button](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/button.gif)
 
 ### Namespace
 `XenionDark.Controls`
