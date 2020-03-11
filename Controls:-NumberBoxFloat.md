@@ -12,8 +12,8 @@
 
 ### Custom Properties
 
-#### `Value` (**readonly**, `int`)
-> The integer value of the content of this NumberBox.
+#### `Value` (**readonly**, `float`)
+> The float value of the content of this NumberBox.
 
 #### `NumberSign` (`Enum`)
 > Either `Positive`, `Negative` or `Both` (_default_):
