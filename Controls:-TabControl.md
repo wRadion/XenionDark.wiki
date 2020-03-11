@@ -13,5 +13,6 @@
 ### Custom Properties
 
 #### `TabPadding` (`Thickness`)
-> The padding around the TabControl. Example with `TabPadding="32px"`:
-![TabPadding](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/tabcontrol_tabpadding.png)
+> The padding around the TabControl. Example with `TabPadding="32px"`:\
+> \
+> ![TabPadding](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/tabcontrol_tabpadding.png)
