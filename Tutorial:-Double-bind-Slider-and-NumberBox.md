@@ -1,3 +1,5 @@
+![Slider and NumberBox](https://github.com/wRadion/XenionDark/blob/master/Wiki/Controls/slider_and_numberbox.gif)
+
 If you want to double bind a Slider to a NumberBox, meaning that the NumberBox will be updated when the Slider moves **and** the Slider will be updated when the NumberBox value is changed, you can do that:
 
 ```xml
