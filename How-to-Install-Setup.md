@@ -31,23 +31,25 @@ Example:
 </Window>
 ```
 
-4. And, add the `Generic.xaml` resource file in your `App.xaml`:
+4. **There's a bug with the designer if you add the following line. I suggest you add this line only when you need to reference the `XenionDark.ComboBoxItem` or `XenionDark.ListBoxItem` styles.**
 
-```xml
-<Application x:Class="MyWPFApplication.App"
-             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:MyWPFApplication"
-             StartupUri="MainWindow.xaml">
-    <Application.Resources>
-        <ResourceDictionary>
-            <ResourceDictionary.MergedDictionaries>
-                <ResourceDictionary Source="/XenionDark;component/Themes/Generic.xaml" />
-            </ResourceDictionary.MergedDictionaries>
-        </ResourceDictionary>
-    </Application.Resources>
-</Application>
-```
+> Add the `Generic.xaml` resource file in your `App.xaml`:
+>
+> ```xml
+><Application x:Class="MyWPFApplication.App"
+>             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+>             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+>             xmlns:local="clr-namespace:MyWPFApplication"
+>             StartupUri="MainWindow.xaml">
+>    <Application.Resources>
+>        <ResourceDictionary>
+>            <ResourceDictionary.MergedDictionaries>
+>                <ResourceDictionary Source="/XenionDark;component/Themes/Generic.xaml" />
+>            </ResourceDictionary.MergedDictionaries>
+>        </ResourceDictionary>
+>    </Application.Resources>
+></Application>
+> ```
 
 ## Setup your first Window
 
