@@ -18,7 +18,7 @@ If you want to double bind a Slider to a NumberBox, meaning that the NumberBox w
            IsSnapToTickEnabled="True" />
 ```
 
-You will need to add a converter to avoid invalid cast exception from string to integer:
+You will need to add a converter to avoid invalid cast exception from empty string to integer:
 
 ```csharp
 using System;
