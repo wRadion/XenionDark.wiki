@@ -43,6 +43,23 @@ namespace WindowsApp
     </xd:ComboBox.ItemContainerStyle>
 </xd:ComboBox>
 ```
+You need this in your `App.xaml` **or** just the .xaml that reference `XenionDark.ComboBoxItem`:
+```xml
+<Application x:Class="MyWPFApplication.App"
+            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:MyWPFApplication"
+            StartupUri="MainWindow.xaml">
+   <Application.Resources>
+       <ResourceDictionary>
+           <ResourceDictionary.MergedDictionaries>
+               <ResourceDictionary Source="/XenionDark;component/Themes/Generic.xaml" />
+           </ResourceDictionary.MergedDictionaries>
+       </ResourceDictionary>
+   </Application.Resources>
+</Application>
+```
+
 ## Static `ComboBoxItem` items
 
 If you want to use static `ComboBoxItem` items use the default one (there's no ~~`<xd:ComboBoxItem />`~~):
