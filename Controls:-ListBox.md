@@ -43,6 +43,23 @@ namespace WindowsApp
     </xd:ListBox.ItemContainerStyle>
 </xd:ListBox>
 ```
+You need this in your `App.xaml` **or** just the .xaml that reference `XenionDark.ListBoxItem`:
+```xml
+<Application x:Class="MyWPFApplication.App"
+            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:local="clr-namespace:MyWPFApplication"
+            StartupUri="MainWindow.xaml">
+   <Application.Resources>
+       <ResourceDictionary>
+           <ResourceDictionary.MergedDictionaries>
+               <ResourceDictionary Source="/XenionDark;component/Themes/Generic.xaml" />
+           </ResourceDictionary.MergedDictionaries>
+       </ResourceDictionary>
+   </Application.Resources>
+</Application>
+```
+
 ## Static `ListBoxItem` items
 
 If you want to use static `ListBoxItem` items use the default one (there's no ~~`<xd:ListBoxItem />`~~):
