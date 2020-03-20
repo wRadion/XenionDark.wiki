@@ -84,7 +84,4 @@ If you want to use static `ComboBoxItem` items use the default one (there's no ~
 
 ### Custom Properties
 
-#### `SizeToItems` (`Enum`)
-> Either `Manual`(_default_) or `Width`:
-  > - When set to `Manual`, the ComboBox width has to be manually set.
-  > - When set to `Width`, the ComboBox width will be automatically set to the largest item in the drop down.
+_None_
